@@ -1,0 +1,17 @@
+(version 1)
+# CLAUDE.md kural 5: hat >= 0.5 mm (yalniz LM5118 fanout alaninda 0.4)
+(rule "hat_min_0.5"
+  (condition "A.Type == 'Track' && !A.insideArea('U1_FAN')")
+  (constraint track_width (min 0.5mm)))
+(rule "U1_fanout"
+  (condition "A.insideArea('U1_FAN') && B.insideArea('U1_FAN')")
+  (constraint clearance (min 0.2mm)))
+# CLAUDE.md kural 6: bakir dolgu - yol >= 1.0 mm
+(rule "dolgu_yol_1mm"
+  (condition "(A.Type == 'Zone' && B.Type == 'Track') || (A.Type == 'Track' && B.Type == 'Zone')")
+  (constraint clearance (min 1.0mm)))
+# CLAUDE.md kural 3: via 0.5/1.2 mm
+(rule "via_0.5_1.2"
+  (condition "A.Type == 'Via'")
+  (constraint hole_size (min 0.5mm) (max 0.5mm))
+  (constraint via_diameter (min 1.2mm) (max 1.2mm)))

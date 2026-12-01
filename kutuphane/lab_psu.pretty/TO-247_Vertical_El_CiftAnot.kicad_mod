@@ -1,0 +1,123 @@
+(footprint "TO-247_Vertical_El_CiftAnot"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(jumper_pad_groups ("1" "3"))
+	(descr "TO-247-3 dikey, el lehimi icin genis ped; metal tab +Y (sogutucu) tarafinda")
+	(property "Reference" "REF**"
+		(at 0 -4.6 0)
+		(layer "F.SilkS")
+		(uuid "ed272a7d-f192-4ee3-aa7e-f1df08aa9892")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TO-247"
+		(at 0 6.5 0)
+		(layer "F.Fab")
+		(uuid "0be46117-b18c-4d70-b4bf-873042ad9398")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bcb7d49a-cea0-4410-92e5-c55eb151dbc0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "744b8e54-b043-4699-b8b4-5a09f5723f77")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -8 1.6)
+		(end 8 1.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "362bcfb4-e8ce-41c4-9b66-75fcbf1a9f47")
+	)
+	(fp_rect
+		(start -8 -2.6)
+		(end 8 2.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d2e1ddfa-aeb9-4fbe-a093-474d1fee6d76")
+	)
+	(fp_rect
+		(start -8.3 -3)
+		(end 8.3 3.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b47a8ccc-3039-400e-8c10-dfb39a714bf0")
+	)
+	(pad "1" thru_hole oval
+		(at -5.45 0)
+		(size 3 4)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "46f00878-5615-44f7-8392-41038ba5e621")
+	)
+	(pad "2" thru_hole oval
+		(at 0 0)
+		(size 3 4)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a8bb03be-0ef6-46a0-9279-1587b77e2e3a")
+	)
+	(pad "3" thru_hole oval
+		(at 5.45 0)
+		(size 3 4)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1e70bd94-262a-4424-bba5-c167cdfb7a75")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-247-3_Vertical.step"
+		(offset
+			(xyz 5.5 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 180)
+		)
+	)
+)

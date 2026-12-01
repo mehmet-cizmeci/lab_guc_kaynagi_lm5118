@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "lab_psu") (type "KiCad") (uri "${KIPRJMOD}/kutuphane/lab_psu.pretty") (options "") (descr "LM5118 lab guc kaynagi proje footprintleri"))
+)
