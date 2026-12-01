@@ -58,7 +58,8 @@ olarak sipariş edilebilir. Üst yüzde yalnızca 8 tel köprü vardır.
 - **Kondansatörler:** girişte 6 × 1000 µF / 35 V düşük empedanslı elektrolitik + 9 × 4,7 µF seramik;
   çıkışta 6 × 220 µF / 100 V + 7 × 2,2 µF / 100 V seramik. Snubber: 10 Ω 2 W + 1 nF 1 kV C0G (her iki anahtar düğümünde).
 - **L1:** iki adet KT130-26 (sarı/beyaz demir tozu) toroid üst üste yapıştırılır; **10 tur, 3 × 1,5 mm emaye tel paralel**
-  (≈ 10–13 µH, 38 A'da geçirgenlik ≈ %65). Toroid kart üzerine M4 naylon vida ve 5–6 mm naylon ara parça ile yatay bağlanır.
+  (≈ 10–13 µH, 38 A'da geçirgenlik ≈ %65). Kartta toroid için delik yoktur: toroid, altından geçen tel köprülere değmemesi için 5–6 mm yalıtkan ara parça
+  (ör. naylon ara parça / pul) üzerine yatay olarak silikonla yapıştırılır.
 
 ### Gerilim ayarı (CV)
 FB düğümüne akım enjeksiyonu ile yapılır:
@@ -165,11 +166,16 @@ vidalanır, sonra karta lehimlenir → elektrolitikler, klemensler, toroid.
 | `baski_alt_maske_1-1.pdf` | 1:1 alt lehim maskesi açıklıkları |
 | `montaj_ust.pdf`, `montaj_alt_smd.pdf` | montaj çizimleri (üst yüz THT, alt yüz SMD) |
 | `BOM.csv` | malzeme listesi: değer, üretici, **Özdisan** ve **LCSC** stok kodları, footprint, yüz, 1 / 2 kart adedi (`;` ayraçlı) |
-| `konum_alt_kicad.csv`, `konum_ust_kicad.csv` | parça konum (dizgi) dosyaları |
+| `BOM_JLCPCB.csv`, `CPL_JLCPCB.csv` | montajlı (dizgili) sipariş için LCSC kodlu BOM ve parça konum dosyası (üst + alt yüz) |
+| `konum_alt_kicad.csv`, `konum_ust_kicad.csv` | KiCad parça konum (dizgi) dosyaları |
 | `lab_guc_kaynagi_lm5118-drl_map.pdf` | delik haritası |
 
 Gerber dosyalarında **F.Cu basılmaz**: kart tek katmanlıdır. Sipariş verirken "1 layer" seçin.
 Evde üretimde 1:1 PDF'leri kullanın; üst yüz serigrafisi (`montaj_ust.pdf`) tel köprülerin yolunu gösterir.
+
+**Montajlı sipariş (JLCPCB vb.):** `BOM_JLCPCB.csv` ve `CPL_JLCPCB.csv` LCSC kodu olan 136 parçayı kapsar. LCSC kodu
+netleşmeyen D3 (S3B), D10 (yeşil LED), sigortalar F1 / F2, toroid L1, soğutucu ve tel köprüler listede yoktur; bunlar elle takılır.
+Sipariş önizlemesinde parça yönlerini (özellikle diyot, transistör ve entegreler) kontrol edin; gerekirse dönüş açısını düzeltin.
 
 ---
 
@@ -205,7 +211,7 @@ bacaklar açılarak takılır); ayrıntı `BOM.csv` "Not" sütunundadır.
 
 **Kart dışında gerekenler (yerel temin):** 2 × 10 kΩ lineer pot + düğme, 60–80 mm 12 V fan, NC termostat 70 °C (isteğe bağlı),
 mini bıçak sigortalar (30 A 32 V ve 15 A ≥ 58 V DC), ≈ 4 m 1,5 mm emaye tel (L1), M3 vida / somun / pul (soğutucu), M4 kablo
-pabuçları, 2,54 mm dişi dupont kablolar, M4 naylon vida + ara parça (toroid), termal macun, tel köprüler için 0,5 mm kılıflı
+pabuçları, 2,54 mm dişi dupont kablolar, 5–6 mm yalıtkan ara parça + nötr silikon (toroid), termal macun, tel köprüler için 0,5 mm kılıflı
 ve 1,5 mm tek damarlı tel.
 
 **Örnek maliyet (Kasım 2026):** kart üzerindeki malzemeler 1 kart için Özdisan'dan **≈ 38 USD** (KDV hariç),

@@ -23,7 +23,7 @@ aynı nette; telin izleyeceği yol **üst serigrafide çizili** (W numarası yan
 1. **Önce tel köprüler**, sonra kısa parçalar (dirençler, kondansatörler), en son büyük parçalar (TO-247, klemens, toroid).
 2. Her köprü **tek parça düz tel**: yatay, dikey ya da 45°; kıvrım yok, teller birbirini kesmez. Gergin ve karta yatık döşenir.
 3. Kalın GND telleri **kısa ve karta yakın** olmalı (güç döngüsü). Makaron geçirin; uçlar alt yüzde pede lehimlenir.
-4. **L1 toroidi 5–6 mm naylon ara parça** üzerine monte edin (M4 naylon vida); altından tel köprüler geçer.
+4. **L1 toroidi 5–6 mm yalıtkan ara parça** (naylon ara parça / pul) üzerine silikonla yapıştırın; kartta toroid için delik yoktur. Altından tel köprüler geçer, toroid tellere değmemelidir.
 5. Üstte teller birbirinin üzerinden geçebilir; bu yüzden ince tellerin hepsi kılıflı olmalı.
 6. Montajdan sonra her köprüyü ölçün: uçlar arası direnç ≈ 0 Ω, komşu netlere kısa devre yok.
 

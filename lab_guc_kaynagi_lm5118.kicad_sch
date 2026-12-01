@@ -18450,7 +18450,7 @@
 				)
 			)
 		)
-		(property "Not" "2 adet ust uste, 10 tur 3x1.5 mm emaye paralel; silikonla yapistir"
+		(property "Not" "2 adet ust uste, 10 tur 3x1.5 mm emaye paralel; kartta delik yok: 5-6 mm yalitkan ara parca uzerine silikonla yapistir (altindan tel kopruler gecer)"
 			(at 186.69 45.72 0)
 			(hide yes)
 			(show_name no)
